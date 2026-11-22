@@ -21,6 +21,9 @@ EditorBuildSettings:
     path: Assets/__My Project/1/My Project Example Scene A 1.unity
     guid: 7badd7b6271d497448d6f862d13a7688
   - enabled: 1
+    path: Assets/__My Project/assessment1/Entrance.unity
+    guid: 6ce1a691d4ab85d479c5456bb0c2ec33
+  - enabled: 1
     path: Assets/__My Project/assessment1/US Navy Museum.unity
     guid: 858f9b182cf807d40968aa6eb1ca2f75
   - enabled: 1
